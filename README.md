@@ -1,23 +1,43 @@
-<div align="center">
+# NJ.AI Developer Portfolio
 
-# 🚀 2D Animated Portfolio Website
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/NJ.AI?style=flat-square)](https://github.com/NJ108-cell/NJ.AI/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/NJ.AI?style=flat-square&branch=main)](https://github.com/NJ108-cell/NJ.AI/commits/main) [![Primary language](https://img.shields.io/github/languages/top/NJ108-cell/NJ.AI?style=flat-square)](https://github.com/NJ108-cell/NJ.AI)
 
-### A modern, interactive developer portfolio crafted to showcase projects, skills, and professional identity with polished 2D animations, smooth transitions, and a recruiter-friendly user experience.
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/NJ.AI) · [Issues](https://github.com/NJ108-cell/NJ.AI/issues) · [Commits](https://github.com/NJ108-cell/NJ.AI/commits/main) · [Releases](https://github.com/NJ108-cell/NJ.AI/releases) · [Live portfolio](https://nj-ai-psi.vercel.app/)
 
-**[Portfolio Link](https://nj-ai-psi.vercel.app/)**
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
 
-[![Live Website](https://img.shields.io/badge/Live-Demo-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://nj-ai-psi.vercel.app/)
-[![GitHub Repo](https://img.shields.io/badge/GitHub-NJ108--cell-181717?style=for-the-badge&logo=github)](https://github.com/NJ108-cell)
-[![License](https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge)](#-license)
-[![Responsive](https://img.shields.io/badge/Responsive-Yes-2563eb?style=for-the-badge)](#-features)
+## Overview
 
-<br />
+NJ.AI is a personal developer portfolio that presents projects, skills, and professional information.  
+It uses a responsive interface with animated transitions and dedicated portfolio sections.  
+The README includes local setup and a link to the deployed portfolio.  
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vercel,netlify,vscode,github&perline=5" alt="Tech Stack Icons" />
+## Features
 
-</div>
+- Showcase projects, skills, and professional experience.
+- Navigate portfolio sections through an animated responsive interface.
+- Run locally or visit the hosted portfolio.
 
----
+## Technology stack
+
+- **Languages / implementation:** CSS, HTML, JavaScript.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+Follow the installation steps in the detailed documentation below or visit the live portfolio.
+
+## Usage
+
+Open the deployed portfolio or run the site locally using the documented commands.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
 
 ## ✨ Overview
 
