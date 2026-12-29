@@ -15,6 +15,18 @@
 </details>
 
 
+<table>
+<tr><td colspan="5" align="center"><strong>DEVELOPER PORTFOLIO / LIVE REPOSITORY PULSE</strong><br><sub>Project-level counters and activity, not account-wide profile totals.</sub></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/NJ.AI/stargazers"><img src="https://img.shields.io/github/stars/NJ108-cell/NJ.AI?style=for-the-badge&amp;color=A78BFA&amp;logo=github&amp;logoColor=white" alt="NJ.AI Stars"></a> <a href="https://github.com/NJ108-cell/NJ.AI/network/members"><img src="https://img.shields.io/github/forks/NJ108-cell/NJ.AI?style=for-the-badge&amp;color=A78BFA&amp;logo=github&amp;logoColor=white" alt="NJ.AI Forks"></a> <a href="https://github.com/NJ108-cell/NJ.AI/issues"><img src="https://img.shields.io/github/issues/NJ108-cell/NJ.AI?style=for-the-badge&amp;color=A78BFA&amp;logo=github&amp;logoColor=white" alt="NJ.AI Issues"></a> <a href="https://github.com/NJ108-cell/NJ.AI/graphs/contributors"><img src="https://img.shields.io/github/contributors/NJ108-cell/NJ.AI?style=for-the-badge&amp;color=A78BFA&amp;logo=github&amp;logoColor=white" alt="NJ.AI Contributors"></a> <a href="https://github.com/NJ108-cell/NJ.AI/pulse"><img src="https://img.shields.io/github/commit-activity/m/NJ108-cell/NJ.AI?style=for-the-badge&amp;color=A78BFA&amp;logo=github&amp;logoColor=white" alt="NJ.AI Monthly commits"></a></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/NJ.AI/pulse">Activity timeline</a> · <a href="https://github.com/NJ108-cell/NJ.AI/graphs/languages">Language mix</a> · <a href="https://github.com/NJ108-cell/NJ.AI/graphs/contributors">Contributor graph</a> · <a href="https://github.com/NJ108-cell/NJ.AI/issues">Issue tracker</a></td></tr>
+</table>
+
+<details><summary>Explore the live project dashboard</summary>
+
+[Repository overview](https://github.com/NJ108-cell/NJ.AI) · [Commit history](https://github.com/NJ108-cell/NJ.AI/commits) · [Release history](https://github.com/NJ108-cell/NJ.AI/releases)
+
+</details>
+
 ## Overview
 
 NJ.AI is a personal developer portfolio that presents projects, skills, and professional information.  
@@ -96,7 +108,7 @@ It also reduces friction in communication by offering direct redirection for ema
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vercel,netlify,figma,github&perline=5" alt="Skill Icons" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vercel,netlify,figma,github&amp;perline=5" alt="Skill Icons" />
 
 </div>
 
