@@ -4,7 +4,16 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/NJ.AI) · [Issues](https://github.com/NJ108-cell/NJ.AI/issues) · [Commits](https://github.com/NJ108-cell/NJ.AI/commits/main) · [Releases](https://github.com/NJ108-cell/NJ.AI/releases) · [Live portfolio](https://nj-ai-psi.vercel.app/)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<div align="center"><strong>NJ.AI / DIGITAL WORKBENCH</strong><br><sub>Projects, experience, skills, and contact paths collected into a personal developer portfolio.</sub></div>
+
+<table><tr><td align="center"><code>WORK</code></td><td align="center"><code>SKILLS</code></td><td align="center"><code>STORY</code></td><td align="center"><code>CONTACT</code></td></tr></table>
+
+<details><summary>Open the portfolio navigation</summary>
+
+[Sections](#sections-included) · [Technology](#tech-stack) · [Features](#features)
+
+</details>
+
 
 ## Overview
 
@@ -47,7 +56,7 @@ The portfolio focuses on three things: **visual polish**, **clear storytelling**
 
 ---
 
-## 🎯 Problem Solved
+##  Problem Solved
 
 Most portfolio websites either look visually weak, feel cluttered, or fail to communicate professional value quickly. This project solves that by creating a clean and animated experience that helps visitors understand **who I am, what I build, and how to connect with me** within seconds.
 
@@ -55,22 +64,22 @@ It also reduces friction in communication by offering direct redirection for ema
 
 ---
 
-## 🌟 Features
+##  Features
 
 - ✨ Smooth 2D animations and page transitions.
-- 🎨 Clean, modern, and visually appealing UI/UX.
-- 📱 Fully responsive layout for mobile, tablet, and desktop.
-- 🧠 Interactive content sections with strong readability.
-- 🖱️ Custom hover effects and micro-interactions.
-- 🔗 Project showcase with GitHub and Live Demo links.
-- 📬 Direct contact actions for Email, WhatsApp, LinkedIn, and GitHub.
-- 🚀 Fast-loading and lightweight front-end experience.
-- 🧩 Structured portfolio sections for storytelling and branding.
-- 💼 Recruiter-focused design for better first impressions.
+-  Clean, modern, and visually appealing UI/UX.
+-  Fully responsive layout for mobile, tablet, and desktop.
+-  Interactive content sections with strong readability.
+-  Custom hover effects and micro-interactions.
+-  Project showcase with GitHub and Live Demo links.
+-  Direct contact actions for Email, WhatsApp, LinkedIn, and GitHub.
+-  Fast-loading and lightweight front-end experience.
+-  Structured portfolio sections for storytelling and branding.
+-  Recruiter-focused design for better first impressions.
 
 ---
 
-## 🧱 Sections Included
+##  Sections Included
 
 | Section | Purpose |
 |--------|---------|
@@ -83,7 +92,7 @@ It also reduces friction in communication by offering direct redirection for ema
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -102,7 +111,7 @@ It also reduces friction in communication by offering direct redirection for ema
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```mermaid
 flowchart TD
@@ -128,7 +137,7 @@ flowchart TD
 
 ---
 
-## 📊 Metrics
+##  Metrics
 
 | Metric | Value | Impact |
 |--------|-------|--------|
@@ -141,7 +150,7 @@ flowchart TD
 
 ---
 
-## ⚙️ Installation
+## ⚙ Installation
 
 ### 1. Clone the repository
 
@@ -175,7 +184,7 @@ npm run build
 
 ---
 
-## 🚀 Usage
+##  Usage
 
 After starting the app locally, open the development server URL in your browser to explore the portfolio. You can customize content such as your introduction, projects, skills, experience, and contact details directly from the source files.
 
@@ -188,7 +197,7 @@ This project is ideal for:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```bash
 portfolio/
@@ -205,7 +214,7 @@ portfolio/
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Add dark/light theme toggle.
 - Integrate CMS-based content management.
@@ -218,7 +227,7 @@ portfolio/
 
 ---
 
-## 🤝 Contribution
+##  Contribution
 
 Contributions are welcome to improve design quality, performance, animations, and accessibility.
 
@@ -239,7 +248,7 @@ git push origin feature/improve-portfolio-ui
 
 ---
 
-## 📬 Contact
+##  Contact
 
 <div align="center">
 
@@ -252,13 +261,13 @@ git push origin feature/improve-portfolio-ui
 
 ---
 
-## 💡 Inspiration
+##  Inspiration
 
 This portfolio was built to reflect a **modern developer identity** with a strong focus on animation, clarity, usability, and visual storytelling. The goal is not just to display work, but to create a memorable experience that communicates professionalism and technical creativity.
 
 ---
 
-## 📄 License
+##  License
 
 This project is open-source and available under the **MIT License**.
 
